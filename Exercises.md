@@ -47,12 +47,12 @@ different year each time, maybe any year at random between 1984
 and 1998. (This part is optional and would be much easier if you
 read the section on Ruby’s random number generator on page 38.)
 You can’t stop talking to your date until you shout BYE.
-Hint 1: Don’t forget about chomp! 'BYE' with an Enter at the end is
+ - Hint 1: Don’t forget about chomp! 'BYE' with an Enter at the end is
 not the same as 'BYE' without one!
-Hint 2: Try to think about what parts of your program should
+ - Hint 2: Try to think about what parts of your program should
 happen over and over again. All of those should be in your while
 loop.
-Hint 3: People often ask me, “How can I make rand give me a
+ - Hint 3: People often ask me, “How can I make rand give me a
 number in a range not starting at zero?” Well, you can’t; rand just
 doesn’t work that way. So, I guess you’ll have to do something to
 the number rand returns to you.
