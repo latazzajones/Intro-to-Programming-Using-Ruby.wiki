@@ -36,7 +36,7 @@ and then suggest the result as a bigger and better favorite number.
 the lyrics to that beloved classic, “99 Bottles of Beer on the Wall.”
 
 3.2
-• Boring Bar Date. Whatever you say to your date (whatever you type
+* Boring Bar Date. Whatever you say to your date (whatever you type
 in), it should respond with this:
 Hu!?!? Um - YA! I CAN'T HEAR YOU! THE MUSIC'S TOO LOUD!
 unless you shout it (type in all capitals). If you shout, your date can
